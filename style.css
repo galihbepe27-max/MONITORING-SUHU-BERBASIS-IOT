@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+
+  background: #0b1220; /* dark navy profesional */
+  color: #e5e7eb;
+}
+
+/* ================= HEADER ================= */
+h1 {
+  margin-top: 25px;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  color: #60a5fa;
+  text-transform: uppercase;
+
+  text-align: center;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  width: 92%;
+  margin: auto;
+  text-align: center;
+}
+
+/* ================= CARDS ================= */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+
+/* kartu profesional seperti dashboard industri */
+.card {
+  width: 260px;
+  padding: 22px;
+  border-radius: 12px;
+
+  background: #111827;
+  border: 1px solid #1f2937;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+
+  transition: 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #3b82f6;
+}
+
+/* label */
+.card h2 {
+  font-size: 18px;
+  color: #9ca3af;
+  margin-bottom: 10px;
+}
+
+/* nilai sensor */
+.card p {
+  font-size: 40px;
+  font-weight: bold;
+  color: #22c55e;
+  margin: 0;
+}
+
+/* ================= CHART AREA ================= */
+.chart-container {
+  margin-top: 45px;
+  padding: 20px;
+
+  background: #ffffff;
+  border-radius: 12px;
+
+  border: 1px solid #d1d5db;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* chart canvas biar clean */
+canvas {
+  background: #ffffff;
+  border-radius: 10px;
+}
